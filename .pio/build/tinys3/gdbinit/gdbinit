@@ -1,0 +1,2 @@
+source /home/ubuntu/epaper-tinys3/.pio/build/tinys3/gdbinit/symbols
+source /home/ubuntu/epaper-tinys3/.pio/build/tinys3/gdbinit/connect

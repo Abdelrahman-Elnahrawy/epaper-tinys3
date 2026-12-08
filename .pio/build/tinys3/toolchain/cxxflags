@@ -1,0 +1,7 @@
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=/home/ubuntu/epaper-tinys3/.pio/build/tinys3/specs/picolibc.specs"
+-D__PICOLIBC_ERRNO_FUNCTION=__errno
+-fno-rtti
