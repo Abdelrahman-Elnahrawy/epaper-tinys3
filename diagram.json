@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "author": "Kilo",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-photoresistor", "id": "ldr", "top": -70, "left": 60, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": -70, "left": 140, "attrs": { "value": "10000" } }
+  ],
+  "connections": [
+    [ "esp:3V3", "ldr:1", "red" ],
+    [ "ldr:2", "r1:1", "green" ],
+    [ "r1:2", "esp:GND.1", "black" ],
+    [ "ldr:2", "esp:1", "blue" ],
+    [ "esp:4", "esp:GND.2", "purple" ]
+  ]
+}

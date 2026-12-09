@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "author": "Kilo",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-photoresistor", "id": "ldr", "top": -70, "left": 60, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": -70, "left": 140, "attrs": { "value": "10000" } },
+    { "type": "wokwi-led", "id": "ledHappy", "top": 110, "left": 0, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "ledCry", "top": 110, "left": 60, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "ledReading", "top": 110, "left": 120, "attrs": { "color": "yellow" } }
+  ],
+  "connections": [
+    [ "esp:3V3", "ldr:1", "red" ],
+    [ "ldr:2", "r1:1", "green" ],
+    [ "r1:2", "esp:GND.1", "black" ],
+    [ "ldr:2", "esp:4", "blue" ],
+    [ "esp:2", "ledHappy:A", "green" ],
+    [ "esp:15", "ledCry:A", "red" ],
+    [ "esp:5", "ledReading:A", "yellow" ],
+    [ "ledHappy:C", "esp:GND.2", "black" ],
+    [ "ledCry:C", "esp:GND.3", "black" ],
+    [ "ledReading:C", "esp:GND.4", "black" ]
+  ]
+}
