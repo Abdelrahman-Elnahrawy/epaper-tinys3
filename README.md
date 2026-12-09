@@ -164,7 +164,9 @@ bookmark: drawing shape #0 (happy)
 bookmark: deep sleep 5 s
 ```
 
-Verified build footprint: RAM ~6.0%, Flash ~21.6% of the app partition.
+Verified build footprint (PlatformIO, ESP-IDF 5.x): RAM 6.2% (20,268 B of
+327,680 B), Flash 22.4% (234,989 B of 1,048,576 B). Earlier Windows build
+reported 6.0% / 21.6% on a slightly older IDF.
 
 ---
 
